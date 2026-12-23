@@ -1,5 +1,6 @@
 # Large project datasets
-project_feature/
+/project_feature/*
+!/project_feature/models/
 data/
 
 # Scientific data
@@ -36,3 +37,6 @@ slurm-*.out
 
 # Jupyter virtual documents
 .virtual_documents/
+
+# Model execution output
+/project_feature/models/**/*.out
